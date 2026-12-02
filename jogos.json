@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "The Tunnel Lockdown",
+    "plataforma": "roblox",
+    "descricao": "O primeiro grande projeto da Khyros Studios: um jogo de sobreviver a zumbis no Roblox, feito no Roblox Studio. Já está disponível para jogar. Cada visita e sessão de teste ajuda o jogo a atingir as métricas para o lançamento oficial para todas as idades.",
+    "aviso": "Por causa das políticas de conformidade do Roblox para jogos em desenvolvimento, o acesso inicial pode ficar restrito a contas com 16 anos ou mais. Se você tem menos de 16, adicione o jogo aos favoritos e deixe uma avaliação positiva para apoiar o desenvolvimento.",
+    "tags": ["Roblox Studio", "Sobrevivência", "Zumbis"],
+    "status": "Disponível",
+    "roblox": "https://www.roblox.com/pt/games/140311080511824/The-Tunnel-Lockdown-Release"
+  },
+  {
+    "nome": "OpenBox MR",
+    "plataforma": "computador",
+    "descricao": "Jogo de Mixed Reality para computador feito em Python. Utiliza a webcam para rastrear as suas mãos e misturar objetos e criaturas ao mundo real. Tem Launcher próprio e vários modos, como Sandbox, Practice, Sobrevivência, Invasão e História.",
+    "tags": ["Python", "Pygame", "Mixed Reality"],
+    "status": "Disponível",
+    "licenca": "KSL",
+    "github": "https://github.com/DhaaankMK/OpenBox-MR",
+    "arquivo": "OpenBoxMR.zip"
+  },
+  {
+    "nome": "No Brake Life: 2D",
+    "plataforma": "computador",
+    "embreve": true,
+    "lancamento": "19/11/2026",
+    "descricao": "Jogo 2D de mundo aberto e história, em visão de cima, feito em Python. Em breve para computador. A data de lançamento oficial será anunciada.",
+    "tags": ["Python", "Pygame", "2D", "História"],
+    "status": "Em breve!",
+    "licenca": "DUMP-L",
+    "github": "https://github.com/DhaaankMK/No-Brake-Life",
+    "itch": "https://dhaaankmk.itch.io/no-brake-life",
+    "arquivo": "No_Brake_Life.zip"
+  },
+  {
+    "rascunho": true,
+    "_ajuda": "SLOT PRONTO (Roblox): copie este bloco, apague a linha \"rascunho\" e preencha.",
+    "nome": "Nome do jogo Roblox",
+    "plataforma": "roblox",
+    "descricao": "Descrição do jogo.",
+    "tags": ["Roblox Studio"],
+    "status": "Disponível",
+    "roblox": "https://www.roblox.com/games/0000000000/Nome"
+  },
+  {
+    "rascunho": true,
+    "_ajuda": "SLOT PRONTO (Computador/Python): copie, apague \"rascunho\" e preencha. Use \"embreve\": true para bloquear os botões.",
+    "nome": "Nome do jogo de Computador",
+    "plataforma": "computador",
+    "embreve": false,
+    "lancamento": "",
+    "descricao": "Descrição do jogo.",
+    "tags": ["Python"],
+    "status": "Em desenvolvimento",
+    "github": "",
+    "itch": "",
+    "arquivo": ""
+  }
+]

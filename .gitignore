@@ -1,0 +1,11 @@
+# Nunca suba isto para o repositório público
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.key
+*.pem
+Configurações.json
+.DS_Store
+Thumbs.db
