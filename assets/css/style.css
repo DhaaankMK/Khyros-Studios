@@ -133,3 +133,77 @@ h2 { font: 400 clamp(1.9rem, 4.2vw, 3.1rem)/1.1 var(--serif); letter-spacing: -0
   .sky, .panel { animation: none; }
   .hiding-face { transition: none; }
 }
+
+/* ===== Jogos ===== */
+.panel-top { align-items: flex-start; }
+.sub { color: var(--muted); max-width: 60ch; margin: -12px 0 20px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+.chip { cursor: pointer; border: 3px solid var(--y-deep); background: var(--panel); color: var(--muted); font: 700 0.92rem var(--sans); padding: 9px 18px; transition: background 0.1s, color 0.1s, border-color 0.1s; }
+.chip:hover { color: var(--paper); border-color: var(--y-lit); }
+.chip[aria-pressed="true"] { background: var(--sky); color: var(--ink); border-color: var(--sky); }
+
+.games { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 26px; }
+.game { width: 100%; height: 100%; display: flex; flex-direction: column; text-align: left; cursor: pointer; color: inherit; font: inherit; padding: 0; box-shadow: 6px 6px 0 var(--sky); transition: transform 0.1s, box-shadow 0.1s; }
+.game:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 var(--sky); }
+.game:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--sky); }
+.game-cover { aspect-ratio: 16 / 9; width: 100%; }
+.game-body { padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.game-body h3 { font: 400 1.5rem/1.15 var(--serif); }
+.game-body p { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+
+.game-cover, .pf-cover-in { position: relative; overflow: hidden; display: grid; place-items: center; background: linear-gradient(135deg, var(--y-deep), #05031a); border-bottom: 4px solid var(--y-deep); }
+.cover-roblox { background: linear-gradient(135deg, #1a00a8, #38b6ff); }
+.game-cover img, .pf-cover-in img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover-txt { font: 400 1.6rem var(--serif); text-align: center; padding: 0 16px; text-shadow: 3px 3px 0 var(--ink); }
+
+.badge { display: inline-block; font: 700 0.78rem/1 var(--sans); letter-spacing: 0.04em; text-transform: uppercase; padding: 6px 10px; background: var(--lav); color: var(--ink); }
+.badge-roblox { background: var(--sky); }
+.badge-computador { background: var(--lav); }
+
+/* Profile (modal) */
+.profile { margin: auto; width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; color: var(--paper); padding: 0; }
+.profile::backdrop { background: rgba(0, 0, 0, 0.78); }
+.profile[open] { animation: enter 0.2s ease-out; }
+.pf-close { position: absolute; top: 8px; right: 8px; z-index: 2; width: 40px; height: 40px; cursor: pointer; border: 3px solid var(--y-deep); background: var(--ink); color: var(--paper); font: 700 1.6rem/1 var(--sans); }
+.pf-close:hover { border-color: var(--sky); }
+.pf-cover-in { aspect-ratio: 21 / 8; width: 100%; }
+.pf-body { padding: clamp(18px, 3vw, 32px); display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.pf-body h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.6rem); max-width: none; }
+.pf-desc { color: var(--cloud); max-width: 62ch; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { border: 2px solid var(--y-lit); color: var(--lav); font-size: 0.82rem; font-weight: 600; padding: 4px 10px; }
+.pf-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0; width: 100%; border: 3px solid var(--y-deep); }
+.pf-facts div { padding: 10px 14px; border-right: 3px solid var(--y-deep); }
+.pf-facts div:last-child { border-right: 0; }
+.pf-facts dt { color: var(--muted); font-size: 0.8rem; }
+.pf-facts dd { font-weight: 700; }
+.pf-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 6px; }
+.btn-github { background: #24292f; box-shadow: 0 6px 0 #0d1117; }
+.btn-github:hover { background: #32383f; }
+.btn-itch { background: #fa5c5c; color: #1a0000; box-shadow: 0 6px 0 #a63a3a; }
+.btn-itch:hover { background: #ff7373; }
+.btn-roblox { background: #e2231a; box-shadow: 0 6px 0 #8f1610; }
+.btn-roblox:hover { background: #f23b32; }
+.btn.is-off { cursor: not-allowed; opacity: 0.55; box-shadow: inset 0 0 0 3px var(--y-deep); }
+.btn.is-off:active { transform: none; }
+
+@media (max-width: 720px) {
+  .tabs button { font-size: 0.78rem; }
+  .pf-links .btn { width: 100%; }
+  .pf-facts div { border-right: 0; border-bottom: 3px solid var(--y-deep); }
+  .pf-facts div:last-child { border-bottom: 0; }
+  .sub { margin-top: -8px; }
+}
+
+/* ===== Sobre unificado (inclui Social) ===== */
+.join { margin-top: 36px; }
+.join-title { font: 400 clamp(1.5rem, 3vw, 2.1rem)/1.15 var(--serif); max-width: 20ch; margin-bottom: 12px; }
+.links-title { font: 400 1.5rem var(--serif); margin: 36px 0 14px; }
+.social { margin-top: 0; grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .social { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) { .social { grid-template-columns: 1fr; } .tabs button { font-size: 0.9rem; } }
+
+/* Badges lado a lado e status "Em breve!" */
+.badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.badge-soon { background: #ffd23f; color: #1a1200; }
+.pf-aviso { max-width: 62ch; padding: 10px 14px; border-left: 4px solid #ffd23f; background: rgba(255, 210, 63, 0.08); color: var(--cloud); font-size: 0.92rem; }
