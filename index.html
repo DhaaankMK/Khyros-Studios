@@ -3,63 +3,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Khyros Studios: jogos no Roblox Studio e em Python</title>
-  <meta name="description" content="Khyros Studios é um estúdio pequeno que cria jogos no Roblox Studio e em Python. Veja os jogos e entre no nosso Discord.">
-  <meta property="og:title" content="Khyros Studios">
-  <meta property="og:description" content="Um estúdio pequeno que faz jogos no Roblox Studio e em Python.">
+  <title>Khyros Studios — ideias que viram mundos</title>
+  <meta name="description" content="A Khyros Studios é uma equipe indie que transforma ideias em jogos no Roblox e no computador.">
+  <meta property="og:title" content="Khyros Studios — ideias que viram mundos">
+  <meta property="og:description" content="Conheça os jogos, a equipe e o processo criativo da Khyros Studios.">
   <meta property="og:image" content="assets/img/poster.jpg">
-  <meta name="author" content="DhaaankMK">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="theme-color" content="#38b6ff">
+  <meta name="theme-color" content="#090b18">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="intro-active">
   <a class="skip" href="#main">Pular para o conteúdo</a>
-  <div class="sky" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="intro-sequence" id="intro-sequence" aria-hidden="true">
+    <div class="intro-grid"></div>
+    <div class="intro-orb intro-orb-a"></div><div class="intro-orb intro-orb-b"></div>
+    <div class="intro-line intro-line-a"></div><div class="intro-line intro-line-b"></div>
+    <div class="intro-lockup"><span class="intro-kicker">uma produção independente</span><strong>Khyros <i>Studios</i></strong><span class="intro-rule"></span><small>apresenta</small></div>
+    <button class="intro-skip" id="intro-skip" type="button">Pular introdução <span>→</span></button>
+  </div>
 
   <header class="top">
     <a class="brand" href="#home" data-go="home" aria-label="Khyros Studios, ir para Home">
-      <img src="assets/img/favicon.png" alt="" width="34" height="34">
-      <span>Khyros Studios</span>
+      <span class="brand-mark"><img src="assets/img/favicon.png" alt="" width="30" height="30"></span>
+      <span>Khyros <i>Studios</i></span>
     </a>
-    <div class="tabs" role="tablist" aria-label="Seções do site">
-      <button role="tab" id="t-home" aria-controls="p-home" data-tab="home">Home</button>
+    <nav class="tabs" role="tablist" aria-label="Seções do site">
+      <button role="tab" id="t-home" aria-controls="p-home" data-tab="home">Início</button>
       <button role="tab" id="t-jogos" aria-controls="p-jogos" data-tab="jogos">Jogos</button>
-      <button role="tab" id="t-sobre" aria-controls="p-sobre" data-tab="sobre">Sobre</button>
-      <button role="tab" id="t-video" aria-controls="p-video" data-tab="video">Vídeo</button>
-    </div>
+      <button role="tab" id="t-sobre" aria-controls="p-sobre" data-tab="sobre">Sobre Nós</button>
+      <button role="tab" id="t-video" aria-controls="p-video" data-tab="video">Introdução</button>
+    </nav>
     <div class="top-actions">
       <button class="sound" id="sound" type="button" aria-pressed="true">Som ligado</button>
-      <a class="btn btn-discord btn-sm" href="https://discord.gg/EfJBGYjY3a" target="_blank" rel="noopener">Discord</a>
+      <a class="btn btn-discord btn-sm" href="https://discord.gg/EfJBGYjY3a" target="_blank" rel="noopener">Discord ↗</a>
     </div>
   </header>
 
+  <div class="credits-bar" aria-label="Créditos do site">
+    <span><b>By</b> DhaaankMK</span><span><b>Programmed in</b> HTML</span><button type="button" class="credit-highlight" aria-label="Site publicado via GitHub Pages"><b>Published via</b> GitHub</button>
+  </div>
+
   <main id="main">
     <section class="panel home" role="tabpanel" id="p-home" aria-labelledby="t-home" hidden>
-      <img class="pad pad-l" src="assets/img/controller.png" alt="" width="134" height="94">
-      <div class="home-center">
-        <h1 class="sr">Khyros Studios</h1>
-        <img id="logo" class="logo" src="assets/img/logo-wide.png" alt="Logo da Khyros Studios" width="1100" height="520">
-        <p class="lead">Jogos feitos no Roblox Studio e em Python, por um estúdio pequeno.</p>
+      <div class="home-copy">
+        <p class="eyebrow"><span class="pulse"></span> equipe indie • criando agora</p>
+        <h1>Ideias pequenas.<br><em>Mundos enormes.</em></h1>
+        <p class="lead">Somos a Khyros Studios: uma equipe independente que transforma curiosidade, código e muita vontade de criar em jogos únicos.</p>
         <div class="actions">
-          <a class="btn btn-discord" href="https://discord.gg/EfJBGYjY3a" target="_blank" rel="noopener">Entrar no Discord</a>
-          <a class="btn btn-ghost" href="#jogos" data-go="jogos">Ver os jogos</a>
-          <a class="btn btn-ghost" href="#video" data-go="video">Ver a introdução</a>
+          <a class="btn btn-primary" href="#jogos" data-go="jogos">Explorar jogos <span>→</span></a>
+          <a class="btn btn-ghost" href="#sobre" data-go="sobre">Conhecer a equipe</a>
         </div>
+        <div class="home-meta"><span>01</span><b>Roblox</b><span class="line"></span><span>02</span><b>Python</b><span class="line"></span><span>03</span><b>Imaginação</b></div>
       </div>
-      <img class="pad pad-r" src="assets/img/controller.png" alt="" width="134" height="94">
+      <div class="home-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-glow"></div>
+        <img class="logo" src="assets/img/logo-wide.png" alt="" width="1100" height="520">
+        <div class="float-card card-top"><span>STATUS</span><strong>criando...</strong></div>
+        <div class="float-card card-bottom"><span>PRÓXIMO DROP</span><strong>já disponível</strong></div>
+      </div>
     </section>
 
     <section class="panel panel-top" role="tabpanel" id="p-jogos" aria-labelledby="t-jogos" hidden>
       <div class="wrap">
-        <h2>Nossos jogos</h2>
-        <p class="sub">Todos os jogos da Khyros Studios em um só lugar, desenvolvidos apenas no Roblox Studio e em Python. Clique em um jogo para abrir o profile dele.</p>
+        <div class="section-heading"><div><p class="eyebrow">o nosso universo</p><h2>Jogos feitos para<br><em>serem descobertos.</em></h2></div><p class="section-note">Cada projeto é um experimento novo. Clique em um card para abrir os detalhes.</p></div>
         <div class="filters" role="group" aria-label="Filtrar por plataforma">
-          <button type="button" class="chip" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="chip" data-filter="todos" aria-pressed="true">Todos <span>02</span></button>
           <button type="button" class="chip" data-filter="roblox" aria-pressed="false">Roblox</button>
           <button type="button" class="chip" data-filter="computador" aria-pressed="false">Computador</button>
         </div>
@@ -71,71 +87,22 @@
 
     <section class="panel panel-top" role="tabpanel" id="p-sobre" aria-labelledby="t-sobre" hidden>
       <div class="wrap">
-        <h2>Um estúdio pequeno, sem categoria fixa.</h2>
-        <div class="about">
-          <p class="big">A Khyros Studios cria jogos apenas no Roblox Studio e em Python. Não temos um gênero definido: cada projeto nasce de uma ideia nova e a gente vai atrás dela.</p>
-          <dl class="facts px">
-            <div><dt>Plataformas</dt><dd>Roblox Studio e Python</dd></div>
-            <div><dt>Desenvolvedor</dt><dd>DhaaankMK</dd></div>
-            <div><dt>Contato</dt><dd>Discord da comunidade</dd></div>
-          </dl>
+        <div class="section-heading"><div><p class="eyebrow">por trás dos pixels</p><h2>Uma equipe pequena,<br><em>com espaço para tudo.</em></h2></div><p class="section-note">Somos uma equipe independente que aprende, testa e faz jogos do nosso jeito.</p></div>
+        <div class="about-grid">
+          <div class="about-copy"><p class="big">A Khyros Studios nasceu da vontade de criar experiências que a gente mesmo gostaria de jogar. Não seguimos um gênero fixo: seguimos ideias boas.</p><div class="quote">“O próximo mundo começa com uma linha de código.”</div></div>
+          <dl class="facts px"><div><dt>Onde criamos</dt><dd>Roblox Studio<br>e Python</dd></div><div><dt>Quem desenvolve</dt><dd>DhaaankMK<br><span>e colaboradores</span></dd></div><div><dt>O que importa</dt><dd>Aprender<br>e compartilhar</dd></div></dl>
         </div>
-
-        <div class="join px">
-          <div>
-            <h3 class="join-title">Vem jogar, perguntar e acompanhar com a gente.</h3>
-            <p>No Discord você encontra tutoriais e FAQ, abre ticket quando precisa de suporte e vê o que estamos desenvolvendo.</p>
-          </div>
-          <div class="join-actions">
-            <a class="btn btn-discord" href="https://discord.gg/EfJBGYjY3a" target="_blank" rel="noopener">Entrar no Discord</a>
-            <button class="btn btn-ghost" id="copy" type="button" data-link="https://discord.gg/EfJBGYjY3a">Copiar convite</button>
-            <span class="status" id="status" role="status"></span>
-          </div>
-        </div>
-
-        <h3 class="links-title">Links da Khyros</h3>
-        <ul class="social">
-          <li><a href="https://www.youtube.com/@KhyrosStudios" target="_blank" rel="noopener"><b>YouTube</b><span>@KhyrosStudios</span></a></li>
-          <li><a href="https://www.tiktok.com/@khyrosstudiosofc" target="_blank" rel="noopener"><b>TikTok</b><span>@khyrosstudiosofc</span></a></li>
-          <li><a href="https://www.instagram.com/khyros_studios/" target="_blank" rel="noopener"><b>Instagram</b><span>@khyros_studios</span></a></li>
-          <li><a href="https://github.com/DhaaankMK/Khyros-Studios" target="_blank" rel="noopener"><b>GitHub</b><span>DhaaankMK</span></a></li>
-        </ul>
+        <div class="join px"><div><p class="eyebrow">fica por perto</p><h3 class="join-title">Vem jogar e acompanhar com a gente.</h3><p>No Discord você encontra novidades, suporte e os bastidores dos nossos projetos.</p></div><div class="join-actions"><a class="btn btn-discord" href="https://discord.gg/EfJBGYjY3a" target="_blank" rel="noopener">Entrar no Discord ↗</a><button class="btn btn-ghost" id="copy" type="button" data-link="https://discord.gg/EfJBGYjY3a">Copiar convite</button><span class="status" id="status" role="status"></span></div></div>
+        <h3 class="links-title">Encontre a Khyros</h3><ul class="social"><li><a href="https://www.youtube.com/@KhyrosStudios" target="_blank" rel="noopener"><b>YouTube ↗</b><span>@KhyrosStudios</span></a></li><li><a href="https://www.tiktok.com/@khyrosstudiosofc" target="_blank" rel="noopener"><b>TikTok ↗</b><span>@khyrosstudiosofc</span></a></li><li><a href="https://www.instagram.com/khyros_studios/" target="_blank" rel="noopener"><b>Instagram ↗</b><span>@khyros_studios</span></a></li><li><a href="https://github.com/DhaaankMK/Khyros-Studios" target="_blank" rel="noopener"><b>GitHub ↗</b><span>DhaaankMK</span></a></li></ul>
       </div>
     </section>
 
-    <section class="panel" role="tabpanel" id="p-video" aria-labelledby="t-video" hidden>
-      <div class="wrap center">
-        <h2>Conheça nossa introdução!</h2>
-        <div class="frame">
-          <video controls preload="metadata" playsinline poster="assets/img/poster.jpg">
-            <source src="assets/img/intro.mp4" type="video/mp4">
-            Seu navegador não reproduz este vídeo. <a href="assets/img/intro.mp4">Baixe a introdução</a>.
-          </video>
-        </div>
-      </div>
-    </section>
-
+    <section class="panel" role="tabpanel" id="p-video" aria-labelledby="t-video" hidden><div class="wrap center"><p class="eyebrow">a abertura dos nossos jogos</p><h2>Antes do jogo,<br><em>vem a assinatura.</em></h2><div class="frame"><video controls preload="metadata" playsinline poster="assets/img/poster.jpg"><source src="assets/img/intro.mp4" type="video/mp4">Seu navegador não reproduz esta introdução.</video></div></div></section>
   </main>
 
-  <footer class="foot">
-    <p>&copy; 2026 Khyros Studios. Todos os direitos reservados.</p>
-    <p>Feito por DhaaankMK.</p>
-  </footer>
+  <footer class="foot"><p>© 2026 Khyros Studios</p></footer>
 
-  <dialog class="profile px" id="profile" aria-labelledby="pf-title">
-    <button type="button" class="pf-close" id="pf-close" aria-label="Fechar profile">&times;</button>
-    <div class="pf-cover" id="pf-cover"></div>
-    <div class="pf-body">
-      <div class="badges"><span class="badge" id="pf-platform"></span><span class="badge badge-soon" id="pf-soon" hidden>Em breve!</span></div>
-      <h2 id="pf-title"></h2>
-      <p class="pf-desc" id="pf-desc"></p>
-      <p class="pf-aviso" id="pf-aviso" hidden></p>
-      <ul class="tags" id="pf-tags"></ul>
-      <dl class="pf-facts" id="pf-facts"></dl>
-      <div class="pf-links" id="pf-links"></div>
-    </div>
-  </dialog>
-
+  <dialog class="profile px" id="profile" aria-labelledby="pf-title"><button type="button" class="pf-close" id="pf-close" aria-label="Fechar perfil">×</button><div class="pf-cover" id="pf-cover"></div><div class="pf-body"><div class="badges"><span class="badge" id="pf-platform"></span><span class="badge badge-soon" id="pf-soon" hidden>Em breve!</span></div><h2 id="pf-title"></h2><p class="pf-desc" id="pf-desc"></p><p class="pf-aviso" id="pf-aviso" hidden></p><ul class="tags" id="pf-tags"></ul><dl class="pf-facts" id="pf-facts"></dl><div class="pf-links" id="pf-links"></div></div></dialog>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
