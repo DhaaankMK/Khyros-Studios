@@ -1,4 +1,3 @@
-# Nunca suba isto para o repositório público
 .venv/
 venv/
 __pycache__/
